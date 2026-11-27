@@ -8,6 +8,7 @@ Requires Python (3.12 recommended).
 
 ```powershell
 python -m venv .venv
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 ```
