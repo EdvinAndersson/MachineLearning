@@ -1,10 +1,10 @@
-# Linear Regression
+# Machine Learning
 
-A simple machine learning project using NumPy, Matplotlib and PyTorch.
+A collection of machine learning projects using NumPy, Matplotlib and PyTorch.
 
 ## Setup (Windows)
 
-Requires Python 3.12. If it is not installed, run the following command and restart your terminal:
+Requires Python 3.12. Install it if needed and restart your terminal:
 
 ```powershell
 winget install -e --id Python.Python.3.12
@@ -23,11 +23,9 @@ python -m pip install -r requirements.txt
 
 ```powershell
 python --version
-python -c "import numpy as np; import matplotlib.pyplot as plt; import torch; print('All libraries imported successfully!')"
+python -c "import numpy; import matplotlib.pyplot; import torch; print('All libraries imported successfully!')"
 ```
 
-## Run
+## Projects
 
-```powershell
-python main.py
-```
+- [01 - Linear Regression](01_LinearRegression/)
