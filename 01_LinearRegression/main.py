@@ -73,4 +73,4 @@ with torch.no_grad():
     new_input = torch.tensor([5.0])
     prediction = model(new_input)
 
-print("Prediciton:", prediction.item())
+print("Prediction:", prediction.item())
